@@ -8,7 +8,7 @@ body:
       value: |
         Formularz wypełnia launcher moda (zakładka **Hub → Udostępnij swój projekt**).
         **Przeciągnij poniżej plik ZIP projektu i zdjęcie podglądu** (launcher otworzył folder z nimi).
-        Po sprawdzeniu projekt pojawi się w hubie.
+        Projekt pojawi się w hubie automatycznie po chwili (bot sprawdza pliki).
   - type: input
     id: nazwa
     attributes:

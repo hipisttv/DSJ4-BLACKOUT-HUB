@@ -5,6 +5,20 @@ body = os.environ.get("ISSUE_BODY", "")
 number = int(os.environ["ISSUE_NUMBER"])
 token = os.environ.get("GH_TOKEN", "")
 
+# Usunięcie z huba (etykieta "usun"): wpis z tego zgłoszenia i jego folder.
+if os.environ.get("REMOVE") == "true":
+    import shutil
+    with open("index.json", encoding="utf-8") as f:
+        index = json.load(f)
+    for p in index["projects"]:
+        if p.get("issue") == number:
+            shutil.rmtree(os.path.join("projects", p["id"]), ignore_errors=True)
+    index["projects"] = [p for p in index["projects"] if p.get("issue") != number]
+    with open("index.json", "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=2)
+    print("usunieto zgloszenie", number)
+    sys.exit(0)
+
 
 def field(title):
     m = re.search(r"###\s*" + re.escape(title) + r"\s*\n(.*?)(?=\n###\s|\Z)", body, re.S)

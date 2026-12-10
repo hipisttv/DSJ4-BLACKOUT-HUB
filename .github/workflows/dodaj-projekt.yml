@@ -1,0 +1,55 @@
+name: Dodaj projekt do huba
+# Automatycznie: każde zgłoszenie z formularza (etykieta "projekt") po sprawdzeniu ZIP-a trafia do huba od razu.
+# "zatwierdzony" - ponowna próba po poprawce; "usun" na zgłoszeniu - usuwa projekt z huba.
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: hub-index
+  cancel-in-progress: false
+jobs:
+  add:
+    if: >-
+      (github.event.action != 'labeled' && contains(github.event.issue.labels.*.name, 'projekt') && !contains(github.event.issue.labels.*.name, 'usun')) ||
+      (github.event.action == 'labeled' && (github.event.label.name == 'zatwierdzony' || github.event.label.name == 'usun'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dodaj albo usuń projekt
+        id: run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          REMOVE: ${{ github.event.action == 'labeled' && github.event.label.name == 'usun' }}
+        run: python .github/scripts/dodaj_projekt.py > wynik.txt 2>&1 || (cat wynik.txt; echo "fail=1" >> "$GITHUB_OUTPUT")
+      - name: Zapisz
+        if: steps.run.outputs.fail != '1'
+        run: |
+          rm -f wynik.txt
+          git config user.name "hub-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Hub: zgłoszenie #${{ github.event.issue.number }}" || exit 0
+          git pull --rebase
+          git push
+      - name: Odpowiedź
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ steps.run.outputs.fail }}" = "1" ]; then
+            gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} --body "Nie udało się dodać projektu: $(tail -n 1 wynik.txt). Popraw zgłoszenie (edytuj je) - spróbuję ponownie."
+          elif [ "${{ github.event.label.name }}" = "usun" ]; then
+            gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} --body "Projekt usunięty z huba."
+            gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }}
+          else
+            gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} --body "Dodano do huba - projekt jest już w launcherze i edytorze (Hub). Dzięki!"
+            gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }}
+          fi
