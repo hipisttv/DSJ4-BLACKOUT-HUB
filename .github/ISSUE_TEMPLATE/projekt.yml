@@ -1,14 +1,14 @@
 name: Udostępnij projekt HUD
-description: Dodaj swój projekt HUD do huba DSJ4 BLACKOUT MOD (launcher → zakładka Hub).
+description: Dodaj swój projekt HUD do huba DSJ4 BLACKOUT MOD (launcher / edytor → Hub).
 title: "Projekt: "
 labels: ["projekt"]
 body:
   - type: markdown
     attributes:
       value: |
-        Formularz wypełnia launcher moda (zakładka **Hub → Udostępnij swój projekt**).
-        **Przeciągnij poniżej zdjęcie podglądu i ZIP projektu** (launcher otworzył folder z nimi). ZIP ponad 25 MB: wrzuć go na Google Drive / Dropbox / OneDrive i wklej link w polu niżej.
-        Projekt pojawi się w hubie automatycznie po chwili (bot sprawdza pliki).
+        Formularz wypełnia launcher albo edytor moda (**Hub → Udostępnij swój projekt**).
+        Hub nie przechowuje projektów - wrzuć ZIP projektu na Google Drive / Dropbox / OneDrive / MEGA
+        (udostępnianie „każdy, kto ma link”) i wklej link poniżej. Projekt pojawi się w hubie automatycznie po chwili.
   - type: input
     id: nazwa
     attributes:
@@ -28,15 +28,17 @@ body:
       description: Co zawiera projekt, dla jakich trybów (indywidualne, drużynowe, KO), czcionki, styl.
     validations:
       required: true
-  - type: textarea
-    id: pliki
-    attributes:
-      label: Pliki (ZIP projektu i zdjęcie)
-      description: Przeciągnij tutaj zdjęcie podglądu (.png / .jpg) i plik .zip - jeśli ZIP ma do 25 MB. Większy ZIP wrzuć na Google Drive / Dropbox / OneDrive i wklej link niżej.
-    validations:
-      required: true
   - type: input
     id: link
     attributes:
-      label: Link do ZIP-a (gdy ZIP ma ponad 25 MB)
-      description: Google Drive (udostępnianie „każdy, kto ma link”), Dropbox, OneDrive albo bezpośredni link. Do 2 GB.
+      label: Link do pobrania projektu
+      description: Link do pliku ZIP (Google Drive, Dropbox, OneDrive, MEGA albo inny). Musi być dostępny dla każdego.
+    validations:
+      required: true
+  - type: textarea
+    id: zdjecie
+    attributes:
+      label: Zdjęcie podglądu
+      description: Przeciągnij tutaj zdjęcie podglądu (.png / .jpg) - launcher przygotował je w otwartym folderze.
+    validations:
+      required: true

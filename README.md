@@ -2,9 +2,9 @@
 
 Projekty HUD udostępnione przez graczy. Przeglądasz i pobierasz je w launcherze moda (zakładka **Hub**).
 
-**Udostępnianie:** launcher → *Hub* → *Udostępnij swój projekt*. Launcher przygotuje ZIP projektu i zdjęcie
-podglądu oraz otworzy formularz zgłoszenia - przeciągnij do niego zdjęcie i ZIP (do 25 MB) albo wklej link do ZIP-a
-(Google Drive / Dropbox / OneDrive, do 2 GB) i wyślij. Bot sprawdzi pliki i po chwili projekt sam trafi do huba.
-Pliki ZIP są w zakładce *Releases*.
+**Udostępnianie:** launcher albo edytor → *Hub* → *Udostępnij swój projekt*. Program przygotuje ZIP projektu i zdjęcie
+podglądu. ZIP wrzuć na Google Drive / Dropbox / OneDrive / MEGA (udostępnianie „każdy, kto ma link”), w otwartym
+formularzu wklej link i przeciągnij zdjęcie. Bot po chwili sam doda projekt do huba. Hub przechowuje tylko opis,
+zdjęcie i link - projekt pobiera się od autora.
 
 Lista projektów: [`index.json`](index.json).

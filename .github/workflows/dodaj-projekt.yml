@@ -50,6 +50,6 @@ jobs:
             gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} --body "Projekt usunięty z huba."
             gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }}
           else
-            gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} --body "Dodano do huba - projekt jest już w launcherze i edytorze (Hub). Dzięki!"
+            gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} --body "Dodano do huba - projekt jest już w launcherze i edytorze (Hub). Dzięki! Pamiętaj, żeby link do pobrania działał."
             gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }}
           fi
