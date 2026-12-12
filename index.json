@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "adam-tekstura-8",
+      "name": "Adam Tekstura",
+      "author": "ADAMDSJ",
+      "description": "HUD: \n-INDYWIDUALNY\n-DRUŻYNKOWY / SUPER TEAM\n-KO",
+      "link": "https://www.dropbox.com/scl/fi/u0lreay4ui4lfy5713aca/Adam-Tekstura-KO.zip?rlkey=56mg401vl9yldzjy66djps4qd&st=210d9qc8&dl=0",
+      "image": "projects/adam-tekstura-8/preview.png",
+      "date": "2026-12-12",
+      "issue": 8
+    },
+    {
       "id": "fantasy-motogp-6",
       "name": "Fantasy MotoGP",
       "author": "thatguydom",
