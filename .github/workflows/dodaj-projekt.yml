@@ -17,7 +17,10 @@ jobs:
       (github.event.action == 'labeled' && (github.event.label.name == 'zatwierdzony' || github.event.label.name == 'usun'))
     runs-on: ubuntu-latest
     steps:
+      # Najnowszy stan huba (zadania idą po kolei - poprzednie mogło już dopisać projekt do index.json).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
