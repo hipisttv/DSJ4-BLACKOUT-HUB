@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "2022-igrzyska-olimpijskie-pekin-2",
+      "name": "2022 Igrzyska Olimpijskie Pekin",
+      "author": "IDKSomeRandooo",
+      "description": "HUD zmagań z Igrzysk Olimpijskich w Pekinie w 2022 roku gdzie Dawid Kubacki zdobył brązowy medal na skoczni normalnej.\nDziała dla dwuseryjnych zawodów indywidualnych oraz drużynowych/mikstów, dla obu rodzaji wyjątkiem są noty za konkretny skok.",
+      "link": "https://drive.google.com/file/d/1knOJJGKK01sAIS8tUMZCf8w3hX9G6-cw/view?usp=sharing",
+      "image": "projects/2022-igrzyska-olimpijskie-pekin-2/preview.png",
+      "date": "2026-12-12",
+      "issue": 2
+    },
+    {
       "id": "hud-puchar-kontynentalny-fis-cup-mistrzo-1",
       "name": "HUD Puchar Kontynentalny/FIS Cup/Mistrzostwa Polski",
       "author": "pokadieusz",
