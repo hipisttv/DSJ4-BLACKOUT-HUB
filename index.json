@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "fis-1999-2005-5",
+      "name": "FIS 1999-2005",
+      "author": "thatguydom",
+      "description": "Remake pakietu trasmisyjnego FIS z lat 1999-2005",
+      "link": "https://www.mediafire.com/file/phv9gf19bivuayx/1999-2005.zip/file",
+      "image": "projects/fis-1999-2005-5/preview.png",
+      "date": "2026-12-12",
+      "issue": 5
+    },
+    {
       "id": "calgary-1988-4",
       "name": "Calgary 1988",
       "author": "thatguydom",
