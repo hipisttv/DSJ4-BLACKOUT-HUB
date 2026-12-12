@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "fantasy-motogp-6",
+      "name": "Fantasy MotoGP",
+      "author": "thatguydom",
+      "description": "Fikcyjny pakiet transmisyjny bazowany na tym wykorzystywanym przez FIM w latach 2004-2010",
+      "link": "https://www.mediafire.com/file/u6mjtw1tgrydrf8/Fantasy_MotoGP.zip/file",
+      "image": "projects/fantasy-motogp-6/preview.png",
+      "date": "2026-12-12",
+      "issue": 6
+    },
+    {
       "id": "fis-1999-2005-5",
       "name": "FIS 1999-2005",
       "author": "thatguydom",
