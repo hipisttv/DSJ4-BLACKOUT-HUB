@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "mistrzostwa-polski-2002-3",
+      "name": "Mistrzostwa Polski 2002",
+      "author": "thatguydom",
+      "description": "Wierne odzwierciedlenie pakietu transmisyjnego z MP w latach 2002-03 (+ plansza po skoku, której wówczas nie było)",
+      "link": "https://www.mediafire.com/file/bc1plvgnew0frsm/MP_2002.zip/file",
+      "image": "projects/mistrzostwa-polski-2002-3/preview.png",
+      "date": "2026-12-12",
+      "issue": 3
+    },
+    {
       "id": "2022-igrzyska-olimpijskie-pekin-2",
       "name": "2022 Igrzyska Olimpijskie Pekin",
       "author": "IDKSomeRandooo",
