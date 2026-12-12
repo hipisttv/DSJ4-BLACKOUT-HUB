@@ -1,4 +1,15 @@
 {
   "version": 1,
-  "projects": []
+  "projects": [
+    {
+      "id": "calgary-1988-4",
+      "name": "Calgary 1988",
+      "author": "thatguydom",
+      "description": "Remake pakietu trasmisyjnego z IO w Calgary 1988.",
+      "link": "https://www.mediafire.com/file/bc1plvgnew0frsm/MP_2002.zip/file",
+      "image": "projects/calgary-1988-4/preview.png",
+      "date": "2026-12-12",
+      "issue": 4
+    }
+  ]
 }
