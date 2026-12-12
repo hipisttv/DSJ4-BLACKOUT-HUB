@@ -60,11 +60,13 @@ slug = re.sub(r"[^a-z0-9]+", "-", slug).strip("-")[:40] or "projekt"
 pid = f"{slug}-{number}"
 image = ""
 if img_url:
-    hdr = {"User-Agent": "dsj4-hub"}
+    req = urllib.request.Request(img_url, headers={"User-Agent": "dsj4-hub"})
+    # Token tylko dla samego github.com - bez przenoszenia na przekierowanie (zdjęcia z issue lądują na S3 z własnym
+    # podpisem; S3 z dwoma podpisami naraz odpowiada 400 Bad Request).
     if token and urllib.parse.urlparse(img_url).netloc.endswith("github.com"):
-        hdr["Authorization"] = "Bearer " + token
+        req.add_unredirected_header("Authorization", "Bearer " + token)
     try:
-        with urllib.request.urlopen(urllib.request.Request(img_url, headers=hdr), timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=60) as r:
             data = r.read(10 * 1024 * 1024 + 1)
     except Exception as e:
         fail("nie udało się pobrać zdjęcia: " + str(e)[:120])
