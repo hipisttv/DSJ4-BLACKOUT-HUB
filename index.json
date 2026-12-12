@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "hud-puchar-kontynentalny-fis-cup-mistrzo-1",
+      "name": "HUD Puchar Kontynentalny/FIS Cup/Mistrzostwa Polski",
+      "author": "pokadieusz",
+      "description": "PK FIS CUP MP – HUD do DSJ4 BLACKOUT MOD\n\nTelewizyjny pakiet grafik dla zawodów FIS Cup / Pucharu Kontynentalnego, zrobiony w edytorze HUD z DSJ4 BLACKOUT MOD. Ciemne, minimalistyczne belki z zielonymi, czerwonymi i żółtymi akcentami, czytelne także na małych ekranach. Czcionka: Verdana.\n\nCo zawiera\n\nbelkę startową z numerem, zawodnikiem, flagą i skrótem kraju oraz odległością „to beat” i światłem startowym,\nbelkę z belką startową i jej zmianą (np. „17 (+2)”) oraz zawodnikiem „Next athlete”,\npola prędkości i odległości,\npasek wiatru w trzech wariantach: zielony, czerwony i neutralny przy zerowym przeliczniku, z osobnym kolorowaniem dla wiatru i belki,\npasek not sędziowskich z flagami sędziów,\nbelki wyników dla serii 1-4 (miejsce, zawodnik, odległości z kolejnych serii, punkty),\nosobne warianty dla konkursów indywidualnych i drużynowych (numer drużyny i skoczka, nazwa kraju po angielsku),\nanimowane linie w GIF i 251 flag w komplecie.\n\nWymagania\n\nDSJ4 BLACKOUT MOD 1.5.0 lub nowszy (HUD korzysta z animowanych GIF-ów i elementu „Belka startowa ze zmianą”, które pojawiły się w tej wersji). Mod 1.5.0 jest zgodny z Deluxe Ski Jump 4 w wersji 1.13.1 (działa też z 1.13.0).\nCzcionka Verdana (jest w standardowym Windows).\n\nInstalacja\n\nW edytorze HUD kliknij „Wczytaj z ZIP” i wskaż pobrany plik.\nKliknij „Użyj w grze”, a potem uruchom grę.\n\nUwagi\n\nProjekt obejmuje konkursy indywidualne i drużynowe. Duety (Super Team) nie są w nim uwzględnione.\nW pakiecie jest grafika „TVP SPORT”, czyli zn",
+      "link": "https://www.mediafire.com/file/9qeummsrlhmt5pk/PK_FIS_CUP_MP_pokadieusz.zip/file",
+      "image": "projects/hud-puchar-kontynentalny-fis-cup-mistrzo-1/preview.png",
+      "date": "2026-12-12",
+      "issue": 1
+    },
+    {
       "id": "adam-tekstura-8",
       "name": "Adam Tekstura",
       "author": "ADAMDSJ",
