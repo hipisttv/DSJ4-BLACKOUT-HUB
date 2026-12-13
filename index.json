@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "wc-2011-2020-9",
+      "name": "WC 2011-2020",
+      "author": "@AntekKiepura",
+      "description": "Odwzorowanie grafik telewizyjnych z Pucharu Świata 2011 - 2020. Działa w konkursach indywidualnych (nawet do 4 serii), drużynowych i KO (Turnieju Czterech Skoczni).",
+      "link": "https://skoki.games/mody",
+      "image": "projects/wc-2011-2020-9/preview.png",
+      "date": "2026-12-13",
+      "issue": 9
+    },
+    {
       "id": "mistrzostwa-polski-2002-3",
       "name": "Mistrzostwa Polski 2002",
       "author": "thatguydom",
