@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "gameready-predazzo-2013-ms-12",
+      "name": "Gameready Predazzo 2013 MŚ",
+      "author": "pokadieusz",
+      "description": "HUD z Mistrzostw Świata w Predazzo 2013, na których Kamil Stoch zdobył złoto na skoczni dużej. Przygotowana jest pierwsza i druga seria konkursów indywidualnych i drużynowych, więcej nie dodam kolejnych serii z powodu ograniczonych możliwości grafiki; w 1 serii już jest miejsce na notę z drugiej serii, a nie chciałem zmieniać tak bardzo struktury.",
+      "link": "https://www.mediafire.com/file/6rncsvpwc0wre1i/Predazzo_2013_M%25C5%259A_pokadieusz.zip/file",
+      "image": "projects/gameready-predazzo-2013-ms-12/preview.png",
+      "date": "2026-12-16",
+      "issue": 12
+    },
+    {
       "id": "transmisja-predazzo-2013-ms-11",
       "name": "Transmisja Predazzo 2013 MŚ",
       "author": "pokadieusz",
