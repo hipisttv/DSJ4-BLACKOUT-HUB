@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "2026-27-puchar-swiata-v4-0-13",
+      "name": "2026-27 Puchar Świata v4.0",
+      "author": "Francesco",
+      "description": "Grafiki telewizyjne z sezonu 2026/2027",
+      "link": "https://...puchar",
+      "image": "projects/2026-27-puchar-swiata-v4-0-13/preview.png",
+      "date": "2026-12-19",
+      "issue": 13
+    },
+    {
       "id": "gameready-predazzo-2013-ms-12",
       "name": "Gameready Predazzo 2013 MŚ",
       "author": "pokadieusz",
