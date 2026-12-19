@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "mistrzostwa-slowenii-2026-15",
+      "name": "Mistrzostwa Slowenii 2026",
+      "author": "Wiazja2098",
+      "description": "Odwzorowanie (parę elementów lekko zmienionych) Hudu z transmisji mistrzostw słowenii 2026",
+      "link": "https://www.mediafire.com/file/isxnw6ufeeje0zs/Mistrzostwa+Slowenii+2026.zip/file",
+      "image": "projects/mistrzostwa-slowenii-2026-15/preview.png",
+      "date": "2026-12-19",
+      "issue": 15
+    },
+    {
       "id": "2026-27-puchar-swiata-v4-01-14",
       "name": "2026-27 Puchar Świata v4.01",
       "author": "Wiazja2098",
