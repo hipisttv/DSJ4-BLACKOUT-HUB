@@ -42,3 +42,10 @@ body:
       description: Przeciągnij tutaj zdjęcie podglądu (.png / .jpg) - launcher przygotował je w otwartym folderze.
     validations:
       required: true
+  - type: textarea
+    id: zdjecia
+    attributes:
+      label: Dodatkowe zdjęcia
+      description: Opcjonalnie do 4 własnych zdjęć projektu (.png / .jpg, np. HUD w grze) - przeciągnij je tutaj.
+    validations:
+      required: false
