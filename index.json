@@ -2,6 +2,16 @@
   "version": 1,
   "projects": [
     {
+      "id": "2026-27-puchar-swiata-v4-01-14",
+      "name": "2026-27 Puchar Świata v4.01",
+      "author": "Wiazja2098",
+      "description": "Odwzorowanie grafik z sezonu 2026/27, przystosowanie do indywidualnych, drużynowych/ super team i KO. Tabela TOP 30, TOP 50.",
+      "link": "https://www.mediafire.com/file/a7g83u78cdhkcpz/2026-27_Puchar_%25C5%259Awiata_v4.01.zip/file",
+      "image": "projects/2026-27-puchar-swiata-v4-01-14/preview.png",
+      "date": "2026-12-19",
+      "issue": 14
+    },
+    {
       "id": "2026-27-puchar-swiata-v4-0-13",
       "name": "2026-27 Puchar Świata v4.0",
       "author": "Francesco",
