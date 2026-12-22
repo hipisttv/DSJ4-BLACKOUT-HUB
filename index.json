@@ -2,6 +2,17 @@
   "version": 1,
   "projects": [
     {
+      "id": "raw-air-16",
+      "name": "RAW AIR",
+      "author": "xi",
+      "description": "Oprawa graficzna z turnieju RAW AIR",
+      "link": "https://www.mediafire.com/file/hlsufx7g3snclu9/RAW_AIR_%28Update_%2B_KO%29.zip/file",
+      "image": "projects/raw-air-16/preview.png",
+      "images": [],
+      "date": "2026-12-22",
+      "issue": 16
+    },
+    {
       "id": "mistrzostwa-slowenii-2026-15",
       "name": "Mistrzostwa Slowenii 2026",
       "author": "Wiazja2098",
